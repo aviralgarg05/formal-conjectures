@@ -9,7 +9,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-name = "formal_conjectures"
+name = "formal-conjectures"
 keywords = ["math"]
 defaultTargets = ["FormalConjectures"]
 
@@ -26,5 +26,10 @@ scope = "leanprover-community"
 rev = "v4.22.0"
 
 [[lean_lib]]
+name = "FCPrereqs"
+reservoir = false
+
+[[lean_lib]]
 name = "FormalConjectures"
 globs = ["FormalConjectures.+"]
+needs = ["FCPrereqs"]

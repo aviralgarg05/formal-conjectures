@@ -13,15 +13,15 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
+import FCPrereqs
 
-import FormalConjectures.Util.ProblemImports
-
-open Polynomial
 /-!
 # Class number problem for real quadratic fields
 
 *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Class_number_problem)
 -/
+
+open Polynomial
 
 namespace ClassNumberProblem
 

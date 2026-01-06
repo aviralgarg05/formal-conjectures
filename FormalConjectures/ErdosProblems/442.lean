@@ -13,9 +13,8 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
+import FCPrereqs
 
-import FormalConjectures.Util.ProblemImports
-open scoped Topology
 /-!
 # Erdős Problem 442
 
@@ -25,6 +24,7 @@ open scoped Topology
 namespace Erdos442
 
 open Filter Erdos442
+open scoped Topology
 
 section Prelims
 
