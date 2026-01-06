@@ -13,10 +13,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
-
-import FormalConjectures.Util.ProblemImports
-open scoped Topology
-open Filter
+import Prereqs
 
 /-!
 # Erdős Problem 36
@@ -25,6 +22,9 @@ open Filter
  - [erdosproblems.com/36](https://www.erdosproblems.com/36)
  - [Wikipedial: Minimum overlap problem](https://en.wikipedia.org/wiki/Minimum_overlap_problem)
 -/
+
+open Filter
+open scoped Topology
 
 namespace Erdos36
 

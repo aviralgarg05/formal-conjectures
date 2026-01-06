@@ -13,10 +13,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
-
-import FormalConjectures.Util.ProblemImports
-
-open scoped Polynomial
+import Prereqs
 
 /-!
 # Mathoverflow 339137
@@ -28,6 +25,8 @@ Why do polynomials with coefficients 0,1
 *Reference:* [mathoverflow/339137](https://mathoverflow.net/questions/339137)
 asked by user [*Sil*](https://mathoverflow.net/users/136794/sil)
 -/
+
+open scoped Polynomial
 
 namespace Mathoverflow339137
 

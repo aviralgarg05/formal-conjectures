@@ -14,8 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 -/
 
-
-import FormalConjectures.Util.ProblemImports
+import Prereqs
 
 open Finset
 open scoped Classical

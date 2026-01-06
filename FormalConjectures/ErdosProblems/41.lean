@@ -13,10 +13,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
-
-import FormalConjectures.Util.ProblemImports
-
-variable {α : Type} [AddCommMonoid α]
+import Prereqs
 
 /-!
 # Erdős Problem 41
@@ -25,6 +22,8 @@ variable {α : Type} [AddCommMonoid α]
 -/
 
 open Classical
+
+variable {α : Type} [AddCommMonoid α]
 
 namespace Erdos41
 

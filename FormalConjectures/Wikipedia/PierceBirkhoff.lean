@@ -13,10 +13,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
-
-import FormalConjectures.Util.ProblemImports
-
-open scoped EuclideanGeometry
+import Prereqs
 
 /-!
 # Pierce–Birkhoff conjecture
@@ -30,6 +27,8 @@ Melvin Henriksen and John R. Isbell.
 
 The conjecture has been proved for `n = 1` and `n = 2` by Louis Mahé.
 -/
+
+open scoped EuclideanGeometry
 
 /--
 A set is semi-algebraic in `ℝⁿ` if it can be described by a finite union of sets defined by

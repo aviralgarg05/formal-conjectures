@@ -13,10 +13,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
-import FormalConjectures.Util.ProblemImports
-
-open Nat Finset Filter
-open scoped Real
+import Prereqs
 
 namespace Erdos124
 
@@ -27,6 +24,9 @@ namespace Erdos124
 - [erdosproblems.com/124](https://www.erdosproblems.com/124)
 - [BEGL96] Burr, S. A. and Erdős, P. and Graham, R. L. and Li, W. Wen-Ching, Complete sequences of sets of integer powers. Acta Arith. (1996), 133-138.
 -/
+
+open Nat Finset Filter
+open scoped Real
 
 /--
 Let $3\leq d_1 < d_2 < \cdots < d_k$ be integers such that

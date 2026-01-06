@@ -13,19 +13,10 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
-
-import FormalConjectures.Util.ProblemImports
-
-open scoped Nat
+import Prereqs
 
 /-!
 # Agoh-Giuga conjecture
-
-*Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Agoh-Giuga_conjecture)
--/
-/-!
-
-The **Agoh-Giuga Conjecture**.
 
 References:
 * Wikipedia: https://en.wikipedia.org/wiki/Agoh-Giuga_conjecture
@@ -36,6 +27,8 @@ References:
 * V. Tipu, _A Note on Giuga’s Conjecture_
 
 -/
+
+open scoped Nat
 
 namespace AgohGiuga
 

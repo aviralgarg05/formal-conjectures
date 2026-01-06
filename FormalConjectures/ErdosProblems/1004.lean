@@ -13,13 +13,12 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
+import Prereqs
 
-import FormalConjectures.Util.ProblemImports
+namespace Erdos1004
 
 open Filter Real
 open Nat
-
-namespace Erdos1004
 
 /-- `IsDistinctTotientRun n K` means that the values `φ(n+1), φ(n+2), ..., φ(n+K)` are all distinct. -/
 def IsDistinctTotientRun (n K : ℕ) : Prop :=

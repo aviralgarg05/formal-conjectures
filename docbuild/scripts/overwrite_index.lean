@@ -16,8 +16,8 @@ limitations under the License.
 import MD4Lean
 import Lean
 import Batteries.Data.String.Matcher
-import FormalConjectures.Util.Attributes
 import Mathlib.Data.String.Defs
+import Prereqs.Util.Attributes
 
 
 open Lean
